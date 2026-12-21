@@ -77,8 +77,8 @@ The scheduled runner also requires:
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/coinwatch.git
-cd coinwatch
+git clone https://github.com/netcorex7/CoinWatch.git
+cd CoinWatch
 ```
 
 Create a virtual environment:
