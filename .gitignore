@@ -1,0 +1,54 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Database and runtime state
+*.db-wal
+*.db-shm
+*.db
+*.db-*
+*.db.old*
+.coinwatch.lock
+alerted.json
+
+# Logs
+logs/
+*.log
+
+# Temporary and backup files
+*.bak
+*.bak.*
+*.tmp
+
+# Development and probe outputs
+probe_*.json
+dk_last.json
+probe_output.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local machine configuration and obsolete files
+crontab.txt
+coinwatch.service.txt
+*.backup
+
+# Backup files
+*.bak*
+*.before-*
+
+# Experimental probe scripts
+probe_*.py
