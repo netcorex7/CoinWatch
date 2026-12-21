@@ -210,4 +210,4 @@ The code in this project was generated using AI tools. CoinWatch is an AI-assist
 
 ## License
 
-No license has been specified yet.
+CoinWatch is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
