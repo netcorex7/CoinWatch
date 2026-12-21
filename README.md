@@ -143,7 +143,9 @@ Edit `config.py` to customize:
 
 Price thresholds are defined in Toman. The configured price offset is subtracted from both the minimum and maximum thresholds.
 
-The default configuration values are examples and should be adjusted to current market conditions.
+The values in `config.py`, including `RULES` and `PRICE_OFFSET_TOMAN`, are example settings based on the author's market observations at the time of development. They may become outdated as market prices change.
+
+Before running CoinWatch, review and update these values according to your own requirements and current market prices. These settings are not universal defaults and are not automatically updated.
 
 ## Running CoinWatch
 
@@ -201,6 +203,10 @@ Runtime files such as the database, logs, notification state, and local environm
 - Price thresholds require manual configuration and maintenance.
 - Notification delivery requires valid bot credentials and network access.
 - CoinWatch monitors prices only; it does not execute purchases or trades.
+
+## AI Development Disclosure
+
+The code in this project was generated using AI tools. CoinWatch is an AI-assisted software project.
 
 ## License
 
